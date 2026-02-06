@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 270 20% 98%;
+    --foreground: 270 30% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 270 30% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 270 30% 10%;
+
+    --primary: 276 60% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 48 95% 55%;
+    --secondary-foreground: 270 30% 10%;
+
+    --muted: 270 10% 94%;
+    --muted-foreground: 270 10% 45%;
+
+    --accent: 0 75% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 270 15% 90%;
+    --input: 270 15% 90%;
+    --ring: 276 60% 50%;
+
+    --radius: 0.75rem;
+
+    --hero-gradient: linear-gradient(135deg, hsl(276 60% 30%), hsl(276 60% 15%));
+    --section-dark: 276 40% 8%;
+    --section-dark-foreground: 0 0% 95%;
+    --gold: 48 95% 55%;
+    --gold-foreground: 48 95% 15%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 276 40% 5%;
+    --foreground: 0 0% 95%;
+    --card: 276 35% 10%;
+    --card-foreground: 0 0% 95%;
+    --popover: 276 35% 10%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 276 60% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 48 95% 55%;
+    --secondary-foreground: 270 30% 10%;
+    --muted: 276 20% 15%;
+    --muted-foreground: 270 10% 65%;
+    --accent: 0 75% 55%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 276 20% 18%;
+    --input: 276 20% 18%;
+    --ring: 276 60% 55%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(276 60% 55%), hsl(48 95% 55%));
+  }
+
+  .bg-section-dark {
+    background-color: hsl(276 40% 8%);
+    color: hsl(0 0% 95%);
+  }
+
+  .bg-hero {
+    background: linear-gradient(135deg, hsl(276 60% 30%), hsl(276 60% 12%));
+  }
+
+  .bg-gold-gradient {
+    background: linear-gradient(135deg, hsl(48 95% 55%), hsl(40 95% 45%));
+  }
+}
